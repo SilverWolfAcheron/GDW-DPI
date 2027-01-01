@@ -1,4 +1,6 @@
-# GDW-DPI
+# GDW-DPI v1.0.0
+
+[DPL 1.2 许可全文](LICENSE) · [发布清单](RELEASE-SCHEDULE.md) · [许可接受方式](RELEASE-SCHEDULE.md#许可接受方式)
 
 GDW-DPI 是面向 Windows x64 的 C++17 网络流量分析工具。它可以通过 Npcap 实时采集流量，也可以离线回放 PCAP 和 PCAPNG 文件，按源地址、目的地址、源端口、目的端口和传输层协议统计流量。
 
@@ -72,8 +74,12 @@ HTTP/2 样本在 JA4H 测试中标记为 `N/A`，不计入通过或失败的用�
 
 ## 许可证
 
-仓库中的 [LICENSE](LICENSE) 收录了 [Declaude Project License 1.2](https://github.com/a764506248/declaude-license) 原文（`LicenseRef-Declaude-1.2`）。该许可限制在适用项目中使用 Claude、Claude Code 等 Anthropic 工具。
+Copyright (c) 2027 SilverWolf
 
-**当前尚未指定适用 DPL 的 GDW-DPI 发布版本。** 按照 DPL 条款，权利人需通过发布清单（Release Schedule）明确版本、材料范围和接受方式。仅收录许可文本不代表已授予使用权。
+GDW-DPI **v1.0.0** 的原创材料按 [Declaude Project License 1.2](LICENSE)（`LicenseRef-Declaude-1.2`）授权。具体版本、文件范围和排除项见[发布清单](RELEASE-SCHEDULE.md)。
+
+依赖该许可使用、修改或分发材料前，请先核对第 1 节的资格条件，并按[许可接受方式](RELEASE-SCHEDULE.md#许可接受方式)明确接受条款。DPL 禁止将受许可材料交给 Claude、Claude Code 等受限工具处理，也禁止在本项目的开发、测试、部署和维护等工作中使用这些工具。
+
+请在**你自己的私有 GitHub 仓库**中提交签署声明或事件通知，并按[联系步骤](RELEASE-SCHEDULE.md#联系方式)邀请 `@SilverWolfAcheron` 查阅。建议使用空的专用仓库，避免共享业务代码。[本项目的公开 Issue](https://github.com/SilverWolfAcheron/GDW-DPI/issues) 仅用于一般许可咨询，请勿在其中提交签名、个人资料或事件细节。
 
 第三方材料保留原有许可。有关 `bench/ref/` 中的参考实现及 JA4、JA4S、JA4H 的许可说明，请参阅 [FoxIO JA4](https://github.com/FoxIO-LLC/ja4#licensing)。
