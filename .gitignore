@@ -1,0 +1,28 @@
+# Visual Studio 本机设置和 MSBuild 输出
+/.vs/
+*.vcxproj.user
+/x64/
+/GDW-DPI/x64/
+
+# CMake 构建目录、基准测试输出和本地运行记录
+/out/
+/build/
+/CMakeUserPresets.json
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+
+# 命令行编译产物
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# 本地抓包，保留回归测试使用的参考样本
+*.pcap
+*.pcapng
+!/bench/ref/*.pcap
+!/bench/ref/*.pcapng
+
+# Python 参考脚本缓存
+__pycache__/
